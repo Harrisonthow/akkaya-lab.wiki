@@ -2,6 +2,9 @@ The template makes citing and maintaining large lists of publications easy.
 You can automatically generate full citation details for a paper from just a short identifier.
 You can also fill in your own citation data when you need to.
 
+### Note from Harrison:
+Now, while all of this information is very good in and of itself, I had a bit of trouble trying to implement this specifically with Billur and Munir's ORCIDs. Now, for the most part (as of 11/22) all of the current papers, along with images should be saved and be cached. This means that until a new paper is published, nothing should need to be done. In the future this will obviously change, but I have included a backup of the citations file so that transferring tags and images should be a very straightforward task.
+
 ## Manubot
 
 Citations in this template are made possible by **Manubot**, a suite of tools that (among many other things) lets you automatically generate a citation with full details from just a short identifier for a publication.
@@ -242,9 +245,6 @@ For example:
 - `citations.yaml` gets generated with hundreds of publications, and the ones without a `page` field are the ones from `sources.yaml`, and the ones with a `page` field are from `orcid.yaml`.
 - On your research page, you display your important (`sources.yaml`) papers like `{% include list.html data="citations" component="citation" filter="page: " %}`
 - On another page, you display all ORCID citations from a specific team member like `{% include list.html data="citations" component="citation" filter="page: tim-member" %}`.
-
-### Note from Harrison:
-Now, while all of this information is very good in and of itself, I had a bit of trouble trying to implement this specifically with Billur and Munir's ORCIDs. Now, for the most part (as of 11/22) all of the current papers, along with images should be saved and be cached. This means that until a new paper is published, nothing should need to be done. In the future this will obviously change, but I have included a backup of the citations file so that transferring tags and images should be a very straightforward task.
 
 #### Cache
 
