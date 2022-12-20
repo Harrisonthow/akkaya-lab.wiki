@@ -2,6 +2,10 @@
 
 During the process of building this website, I regularly (with every build) tested the pages on Google Chrome, as I would imagine most website visitors would be using (and judging by the [web analytics]()) I think this is a safe assumption ;) I also periodically tested the website on my iPhone and iPad, and in my experience, I have not faced any issues so far. 
 
+The following links for support have been incredibly helpful in my experience of making this website. In particular, posting a question in the original [template repository](https://github.com/greenelab/lab-website-template) got me a very quick response. 
+
+However, in the event that the template repository is no longer updated, I can recommend [Stackoverflow](https://stackoverflow.com/) for code- and scripting-related questions. If all else fails (especially for scripts/resources I programmed myself), feel free to reach out to me at thow.3@osu.edu, or my cell at (832) 727-5069.
+
 ## Supported Browsers
 
 Every change to the template is regularly tested on the following:
