@@ -1,6 +1,6 @@
 [🏠 Docs Home](https://github.com/harrisonthow/akkaya-lab/wiki/Home)
 
-[▶️ Get Started]((https://github.com/harrisonthow/akkaya-lab/wiki/Get-Started)
+[▶️ Get Started](https://github.com/harrisonthow/akkaya-lab/wiki/Get-Started)
 
 [🗚 Basic Formatting](https://github.com/harrisonthow/akkaya-lab/wiki/Basic-Formatting)
 
